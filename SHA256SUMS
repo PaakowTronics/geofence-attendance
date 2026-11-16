@@ -1,5 +1,5 @@
 628f3a26c75d7e43279d46099cae28c890c1b3113b71a789ddf8e296e7b13567  ./.env.example
-3799aeea38c0d3b3cc6002d87270e37bd59b52f8b7cb90c75338b8acf6645245  ./.gitignore
+4942449b6afd697ee4e0da346cc9d969e6208c2ba24005abd419a03d11c86574  ./.gitignore
 ee39aa057a57ce13dc0fbe198d2dffb9adff2d59083a63918eace125e7acca72  ./LICENSE
 cadbfc80172aadfb13cb0dbc65c5129fae9579251ba35c3cb39ae1f7e3182229  ./README.md
 727ee6373aa35892842948da6d19c4a11c7878646e6b8f638ed69267249dd7aa  ./apps/api/Dockerfile
@@ -14,8 +14,8 @@ b0c297d22f3058a8f3474b7572ad2766c443f79826c21ade234c61f5ecddb7e2  ./apps/api/src
 d4ab74dda815621d5804d431104f3ae260377d7ad8b97708507e1c0c2108cd24  ./apps/api/src/audit/audit.controller.ts
 945fdb814af2e9e676e6f662eb14235ce23d1df6a994acbf41fcdc88b808f1d1  ./apps/api/src/auth/auth.controller.ts
 8fca006c9157a2a24d4b86c2d8c325573a4eed503e44f52c68938b7f81248230  ./apps/api/src/auth/auth.dto.ts
-cd8aedb68af4554ea11acde2800b7382ddb0eedfbcf23d9f1b1d7f191dd4b021  ./apps/api/src/auth/auth.service.ts
-673c3b7064d21382fbb5bfce8258f41f455fc61c38ad831872c14e742e750f26  ./apps/api/src/main.ts
+9132d6ded9bb5ac098bc30a1687ea57df8bc72a827f22a8d34d6f25e98897789  ./apps/api/src/auth/auth.service.ts
+952f37a6acb325aa16240264130dde19569f33e1154f2bb66d60ad660c1a859c  ./apps/api/src/main.ts
 088a4feeb375c0360326b4ae4f1f43cac9b30528b4ce2b4220872766064125b9  ./apps/api/src/prisma.service.ts
 3a2a0369dcb1e989e98948af6a0bf5b2f0420286db6c99ef6caa2177e501ac86  ./apps/api/src/redis.service.ts
 2fa0dbc2db15605b4172d15c1d1cfb8f28c39b3caa859b14daeac39b264a4697  ./apps/api/src/reports/reports.controller.ts
@@ -34,3 +34,4 @@ bc476e10624ab955fd376b9ec5ccda3ee68a10b35f59d381c07d3dd1a17a8b52  ./apps/web/src
 a6f930447ac37ac87795cfa0652ad6d44f6cf683422cb0226f00b181e33fb1bd  ./docker/postgres/init.sql
 fa704efd87dc3b6dd7afca9b40d3343569ce2e49826abd134c120837850df92c  ./nginx/nginx.conf
 fd1979793e2c095fea5790ed7c1d1e619f17fb2d4480ad3715b8bb8f1ce9bf87  ./package.json
+65996936fbb042915f7b74a200fcdde7e410f32a669b1ab9597cfaa4b0faddb5  ./apps/web/src/vite-env.d.ts

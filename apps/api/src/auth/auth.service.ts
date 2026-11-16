@@ -1,6 +1,7 @@
 import {
+  HttpException,
+  HttpStatus,
   Injectable,
-  TooManyRequestsException,
   UnauthorizedException,
 } from '@nestjs/common';
 import { JwtService } from '@nestjs/jwt';
@@ -35,8 +36,9 @@ export class AuthService {
   private async enforceLoginRateLimit(key: string) {
     const attempts = await this.redis.incrementWithExpiry(`login:${key}`, 60);
     if (attempts > 10) {
-      throw new TooManyRequestsException(
+      throw new HttpException(
         'Too many login attempts. Please try again later.',
+        HttpStatus.TOO_MANY_REQUESTS,
       );
     }
   }
