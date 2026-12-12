@@ -7,3 +7,12 @@ coverage/
 .vscode/
 .idea/
 *.tsbuildinfo
+
+# Local data and tool caches — never commit these
+*.dump
+*.sql.gz
+*.sqlite
+*.sqlite3
+backups/
+.vs/
+Thumbs.db

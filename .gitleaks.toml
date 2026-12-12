@@ -1,0 +1,14 @@
+# Gitleaks configuration: defaults plus the example files that are meant to
+# carry placeholders rather than live credentials.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Placeholders, lockfiles and fixtures"
+paths = [
+  '''(^|/)\.env\.example$''',
+  '''\.example$''',
+  '''(^|/)package-lock\.json$''',
+  '''(^|/)pnpm-lock\.yaml$''',
+  '''(^|/)test/fixtures/''',
+]
